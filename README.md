@@ -632,11 +632,11 @@ you have trained your new model on the new data.
 
 ## Submission
 
-Replace these fields in your copy of this README with your own links and platform choice:
+Project links:
 
-- **W&B project:** `https://wandb.ai/<username-or-team>/nyc_airbnb`
-- **Source repository platform:** `GitHub` or `Azure Repos`
-- **Source repository:** your actual GitHub repository URL or Azure Repos URL
+- **W&B project:** https://wandb.ai/majedalsarwani01-none/nyc_airbnb
+- **Source repository platform:** GitHub
+- **Source repository:** https://github.com/MajedAlsarwani/ML_Pipeline
 
 Submit the same information in **Submission Details**:
 

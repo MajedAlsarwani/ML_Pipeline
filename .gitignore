@@ -113,3 +113,9 @@ mlruns/
 outputs/
 random_forest_dir/
 multirun/
+
+# Intermediate output of the basic_cleaning step
+clean_sample.csv
+
+# Written by main.py for the training step
+rf_config.json

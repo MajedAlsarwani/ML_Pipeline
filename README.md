@@ -695,7 +695,7 @@ Confirm that conda is installed, that the development environment is active, and
 repository root. Then identify which step failed and inspect that step's own environment and logs. The starter's
 unimplemented TODO branches are still incomplete even when `mlflow run .` returns successfully.
 
-##Repository platform: GitHub
+## Repository platform: GitHub
 Repository URL: https://github.com/MajedAlsarwani/ML_Pipeline
 W&B project: https://wandb.ai/majedalsarwani01-none/nyc_airbnb
 
